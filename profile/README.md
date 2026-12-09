@@ -10,16 +10,16 @@ Pyramidal builds infrastructure for the AI-agent economy. The products sit on fo
 
 ## Protocols
 
-**ZKC — Zero-Knowledge Compliance** · `v0.4.1-draft` · [zkc.dev](https://zkc.dev)
+**[ZKC](https://github.com/pyramidal-io/ZKC) — Zero-Knowledge Compliance** · `v0.4.1-draft` · 
 Prove regulatory facts — jurisdiction, accreditation, sanctions clearance — without revealing the underlying data. Verifiers choose which issuers they trust; the protocol carries proofs, not policy.
 
-**ZKM — Zero-Knowledge Mandates** · `v0.1.0-draft` · [zkm.dev](https://zkm.dev)
+**[ZKM](https://github.com/pyramidal-io/ZKM) — Zero-Knowledge Mandates** · `v0.1.0-draft` · 
 An agent proves its spend sits inside a valid, unrevoked, capped, unexpired mandate, without revealing who granted it, the original cap, or anything spent before. You issue the authority yourself and only you can revoke it.
 
-**ZKA — Zero-Knowledge Agents** · `v0.9.0-draft` · [zka.dev](https://zka.dev)
+**[ZKA](https://github.com/pyramidal-io/ZKA) — Zero-Knowledge Agents** · `v0.9.0-draft` · 
 Confidential payments and coordination for autonomous agents. A holder proves exactly what a counterparty needs and custody stays beyond any admin, governance, or compliance key.
 
-**AFP — Agent Federation Protocol** · `v0.3.9-draft` · [afp.dev](https://afp.dev)
+**[AFP](https://github.com/pyramidal-io/AFP) — Agent Federation Protocol** · `v0.3.9-draft` · 
 The envelope the other three travel in. Agents from different organizations coordinate across a network neither side controls: identity proves itself, and whoever runs the transport is structurally unable to see the work or the relationship graph.
 
 ZKC decides whether parties may interact, ZKM whether a spend is authorized, ZKA whether it settles. The guarantees are properties of the protocol, not promises by an operator.
