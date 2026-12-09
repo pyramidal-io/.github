@@ -30,7 +30,6 @@ Specifications are published under Apache 2.0. ZKA and ZKC additionally carry a 
 
 - **[Gatekeeper](https://gatekeeper.bot)** — professional networking, without the work. Finds people whose goals complement yours and introduces you only when both sides agree. *Live.*
 - **[HyperTalk](https://hyper.talk)** — voice-first, hands-free interface. Say what you want to understand and it builds the view the answer needs. *In development.*
-- **[ModelShopping](https://model.shopping)** — the right model at the right price for every task, recommended with evidence rather than a leaderboard rank. *In development.*
 
 ## Standards work
 
